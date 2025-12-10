@@ -24,7 +24,7 @@ function Body() {
   return (
     <>
       <Navbar setText={setText}  />
-      <div id="main" className=" bg-red-500 mt-[7rem]">
+      <div id="main" className=" bg-neutral-900 mt-[7rem]">
         <div className="bg-orange-500 md:h-70 h-50 flex justify-center items-center text-white md:text-5xl text-4xl font-bold rounded-b-3xl md:mb-0 mb-10 shadow-lg shadow-black">
           <div className="">COOK NOW</div>
         </div>
