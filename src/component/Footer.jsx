@@ -2,15 +2,15 @@ import React from "react";
 
 function Footer() {
   return (
-    <div className="bg-black">
-      <div className="flex justify-center items-center gap-5 lg:gap-0 lg:pt-0 pt-10">
-        <h1 className="lg:text-5xl text-3xl text-center font-bold text-gray-500   lg:p-10 ">
+    <div className="bg-black ">
+      <div className="flex justify-center items-center gap-5 md:gap-0 md:pt-0 pt-10">
+        <h1 className="md:text-5xl text-3xl text-center font-bold text-gray-500   md:p-10 ">
           FIND <span className="text-orange-700">RECIPE</span>
         </h1>
-        <img src="/image.png" alt="" className="lg:h-15 h-12" />
+        <img src="/image.png" alt="" className="md:h-15 h-12" />
       </div>
-      <div className="lg:flex lg:justify-center">
-        <p className="lg:text-sm lg:leading-relaxed  lg:max-w-3xl lg:mx-auto italic text-white hidden lg:block ">
+      <div className="md:flex md:justify-center">
+        <p className="md:text-sm md:leading-relaxed  md:max-w-3xl md:mx-auto italic text-white hidden md:block ">
           <strong>Disclaimer:</strong> The recipes provided on this website are
           for informational, educational, and entertainment purposes only. While
           we strive to provide accurate ingredients, cooking times, and
@@ -25,7 +25,7 @@ function Footer() {
           or consequences resulting from following any recipe or instructions
           provided herein.
         </p>
-        <p className="lg:text-sm lg:leading-relaxed  lg:max-w-3xl lg:mx-auto italic text-white lg:hidden p-5  ">
+        <p className="md:text-sm md:leading-relaxed  md:max-w-3xl md:mx-auto italic text-white md:hidden p-5  ">
           <strong>Disclaimer:</strong>Recipes are for general information only.
           Ingredients, results, and cooking times may vary. Check for allergies
           and follow safe food practices. The creator is not responsible for any
@@ -33,7 +33,7 @@ function Footer() {
         </p>
       </div>
 
-      <p className="text-center  lg:mt-6 text-white bg-gray-500 lg:p-2 p-1 ">
+      <p className="text-center  md:mt-6 text-white bg-gray-500 md:p-2 p-1">
         © 2025 Recipe App — All rights reserved.
       </p>
     </div>
